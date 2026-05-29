@@ -1,0 +1,8 @@
+rank,niche,demand_score,demand_w0.25,compgap_score,compgap_w0.25,rpm_score,rpm_w0.15,prodscale_score,prodscale_w0.15,demonet_score,demonet_w0.10,diff_score,diff_w0.10,weighted_total,confidence,rpm_usd_range,saturation,demonetization_risk,face_consistency_needed,optimal_duration_min
+1,Lost Civilizations & Archaeological Mysteries,8.5,2.125,7.5,1.875,7.0,1.050,8.5,1.275,7.5,0.750,8.0,0.800,7.875,Med-High,$5-12 (factual $8-12),Competitive->Underserved,Low-Mod 3/10,No,18-22
+2,Ancient / Historical Daily Life,8.0,2.000,7.0,1.750,6.5,0.975,7.0,1.050,6.5,0.650,7.5,0.750,7.175,Medium,$5-9,Underserved->Competitive,Med-High 6-7/10,Yes (design-around),18-22
+3,Ancient Engineering & Megastructures,7.5,1.875,6.5,1.625,8.0,1.200,6.0,0.900,7.5,0.750,8.0,0.800,7.150,Medium,$6-14,Competitive->Underserved,Low 2/10,No,18-20
+4,Maritime Disasters & Shipwrecks,7.5,1.875,6.0,1.500,7.5,1.125,7.5,1.125,6.5,0.650,6.5,0.650,6.925,Medium,$7-12,Competitive,Med 4/10,No (object consistency),20-30
+5,History of Everyday Objects,7.0,1.750,5.0,1.250,6.5,0.975,7.0,1.050,8.0,0.800,8.5,0.850,6.675,Medium,$6-9,Competitive,Low 2/10,No,15-20 (compilation only)
+6,Prehistoric / Ice Age / Human Evolution,7.5,1.875,6.5,1.625,6.0,0.900,5.5,0.825,6.0,0.600,8.0,0.800,6.625,Medium,$5-9,Underserved->Competitive,Med-High 6.5/10,Yes (hardest),18-25
+7,Plagues & Pandemics,7.0,1.750,8.5,2.125,5.0,0.750,6.5,0.975,4.0,0.400,5.5,0.550,6.550,Medium,$3-6 floor,Underserved,High 7.5/10,No,18-22
